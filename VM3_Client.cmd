@@ -1,0 +1,1 @@
+curl http://vm1:8080
